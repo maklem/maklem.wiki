@@ -8,6 +8,8 @@ However computation intensive operations (like compiling) are discouraged by App
 
 So why not move the computations to a remote machine? There is no VS-Code for iPad, but there is [code-server](https://github.com/coder/code-server)
 
+**Conclusion:** Works after a few manual installation steps. Works, but slowly, but works! Consider using more powerful hardware (Maybe a Pi5?)
+
 # Prequisites
 
 ## Node 20.x
